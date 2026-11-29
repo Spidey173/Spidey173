@@ -87,7 +87,7 @@
 
 | Project | Focus | Key Highlights | Verified Testing | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **⚡ Darkrai** | DevSecOps & AST Linter | Durable GitHub webhook processor (HMAC-SHA256, dedup, PostgreSQL + Redis queue + DLQ), Python AST security linter (`ast.parse()`), and automated PR/issue triage with Slack alerts. | **65 Pytests** | [Live Console](https://darkrai17.vercel.app/) • [Code](https://github.com/Spidey173/Darkrai) |
+| **⚡ Darkrai** | DevSecOps & AST Linter | Durable GitHub webhook processor (HMAC-SHA256, dedup, PostgreSQL + Redis queue + DLQ), Python AST security linter (`ast.parse()`), and automated PR/issue triage with Slack alerts. | **65 Pytests** | [Live](https://darkrai17.vercel.app/) • [Code](https://github.com/Spidey173/Darkrai) |
 | **📑 Veridocs** | Document Q&A & Verification | Document Q&A and review workspace for contracts, invoices, and reports with inline `[N]` page citations, claim-level grounding checks, and contract comparison. FastAPI + PostgreSQL (`pgvector`) + Redis + FastEmbed + Next.js 16. | **90 Pytests** | [Code](https://github.com/Spidey173/Veridocs) |
 | **🔍 Prism** | PDF Proofing & Audit | Automated PDF proofing tool that detects conflicting metrics, table math errors, reversed dates, and semantic contradictions (`pgvector` + FastEmbed), pinning clickable highlights to source pages. FastAPI + PostgreSQL 17 + Next.js 15. | **91 Pytests** | [Code](https://github.com/Spidey173/Prism) |
 
