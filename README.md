@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:1e1b4b,70:311042,100:090d16&height=200&section=header&text=Pruthvi%20R&fontSize=44&fontColor=ff4d4d&fontAlignY=42&animation=fadeIn" width="100%" alt="Pruthvi R" />
 
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=42&lines=%E2%9A%A1+Backend+Engineering+%7C+Distributed+Locking;%E2%8F%B3+Temporal+Information+Retrieval+%26+TextOS;%F0%9F%8F%A6+5.86M+Record+Lakehouse+%26+Kafka+Pipelines;%F0%9F%9B%A1%EF%B8%8F+DevSecOps+AST+Static+Analysis+%26+Automation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=42&lines=%E2%9A%A1+Backend+Engineering+%7C+Distributed+Locking;%E2%8F%B3+Temporal+Information+Retrieval+%26+TextOS;%F0%9F%8F%A6+5.86M+Record+Lakehouse+%26+Data+Pipelines;%F0%9F%9B%A1%EF%B8%8F+DevSecOps+AST+Static+Analysis+%26+Automation;%F0%9F%94%8D+PDF+Proofing+%26+Document+AI+Verification" alt="Typing SVG" />
   </a>
 
   <p align="center">
@@ -46,8 +46,8 @@
       <sub>Future data leakage in Chronexa temporal search</sub>
     </td>
     <td align="center" width="20%">
-      <b>470+</b><br/>
-      <sub>Automated Pytests &amp; Playwright E2E suites</sub>
+      <b>520+</b><br/>
+      <sub>Automated Pytests across 6 repositories</sub>
     </td>
   </tr>
 </table>
@@ -60,7 +60,7 @@
 *Full-stack grocery platform engineered with atomic transactional checkout, server-authoritative cart pricing, and race condition prevention.*
 * **Problem**: Flash-sale checkout bursts cause overselling race conditions and client-side price payload tampering.
 * **Engineering**: Enforced server-authoritative price reconciliation, **Redis Lua atomic stock decrements** with conditional SQL lock ordering (`UPDATE products SET stock = stock - %s WHERE id = %s AND stock >= %s`), and Razorpay HMAC-SHA256 signature verification.
-* **Testing & Proof**: **116 passing tests across 21 test files** verifying zero overselling across simulated concurrent checkouts and atomic rollbacks.
+* **Testing & Proof**: **118 Pytests** verifying zero overselling across simulated concurrent checkouts and atomic rollbacks.
 * 🌐 **Links**: [Live Storefront](https://dailydrop17.vercel.app/) · [Admin Portal](https://dailydrop17.vercel.app/admin_login) · [GitHub Repo](https://github.com/Spidey173/Dailydrop)
 
 ---
@@ -69,7 +69,7 @@
 *End-to-end data pipeline that ingests, validates, and cleans multi-million financial records across 10 relational entities.*
 * **Problem**: Loading 5.86M unvalidated financial records risks foreign-key deadlocks, corrupted row crashes, and credential leaks.
 * **Engineering**: **Medallion Architecture (Bronze ➔ Silver ➔ Gold)**, Apache Airflow DAG orchestration, AWS Glue ETL jobs, dynamic in-memory AES-256 decryption via AWS SSM KMS SecureString, 4-tier topological sorting, and audited AWS S3 Dead Letter Queue (DLQ).
-* **Testing & Proof**: **~42,000 rows/sec** bulk binary COPY streaming loading 5.15M+ rows in ~2.1m; **720,000+ quarantined rows** in S3 DLQ with zero pipeline crashes; **60 passing Pytests**.
+* **Testing & Proof**: **~42,000 rows/sec** bulk binary COPY streaming loading 5.15M+ rows in ~2.1m; **720,000+ quarantined rows** in S3 DLQ with zero pipeline crashes; **69 Pytests** (Data Quality, API Security, Staged Refresh, Live PostgreSQL).
 * 🌐 **Links**: [Live Dashboard](https://ledgerflow17.vercel.app/) · [DLQ Audit Report](https://ledgerflow17.vercel.app/audit-report) · [GitHub Repo](https://github.com/Spidey173/LedgerFlow)
 
 ---
@@ -78,7 +78,7 @@
 *Point-in-time workplace-memory search engine and dry-run Action Assistant (TextOS) eliminating temporal data leakage.*
 * **Problem**: Standard RAG pipelines retrieve future facts invalid at historical query times, and unconstrained LLM actions risk destructive side-effects.
 * **Engineering**: Pre-retrieval temporal boundaries (`timestamp <= as_of`), dual-stream FastEmbed ONNX dense vectors + cached BM25 fused via Reciprocal Rank Fusion ($k=60$), cross-encoder reranking, and allowlisted dry-run action schemas.
-* **Testing & Proof**: **86.8% Holdout Top-10 retrieval** (MRR 0.683, local benchmark) with **0.0% future knowledge leakage**; **12/12 passing action benchmark schemas**; **62 passing Pytests**.
+* **Testing & Proof**: **86.8% Holdout Top-10 retrieval** (MRR 0.683, local benchmark) with **0.0% future knowledge leakage**; **12/12 passing action benchmark schemas**; **90 Pytests**.
 * 🌐 **Links**: [Live Web UI](https://chronexa17.vercel.app/) · [GitHub Repo](https://github.com/Spidey173/Chronexa)
 
 ---
@@ -87,10 +87,9 @@
 
 | Project | Focus | Key Highlights | Verified Testing | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **⚡ Darkrai** | DevSecOps &amp; AST Linter | Sub-5ms webhook HMAC-SHA256 gateway, Redis worker queue with DLQ, Python AST security linter (`ast.parse()`), and transactional outbox. | **75 Pytests** | [Live Console](https://darkrai17.vercel.app/) • [Code](https://github.com/Spidey173/Darkrai) |
-| **📑 Veridocs** | Document AI &amp; Verification | PostgreSQL **pgvector (HNSW cosine embeddings)** + hybrid BM25 search, automated **RAG Triad Telemetry**, and citation drawer. | **160 Tests** (Unit + E2E) | [Live Demo](https://veridocs17.vercel.app/) • [Code](https://github.com/Spidey173/Veridocs) |
-| **🏸 Haneka** | Concurrency &amp; Booking | Engineered with database-level pessimistic row locking (`SELECT ... FOR UPDATE`) and atomic slot allocations to prevent double-bookings. | **43 Pytests** | [Live Demo](https://haneka.vercel.app/) • [Code](https://github.com/Spidey173/Haneka) |
-| **👾 Pixora** | Real-Time Gaming Platform | Retro arcade platform with 17 mini-games, anti-cheat session tokens, and sub-millisecond leaderboards backed by Redis Sorted Sets (ZSET). | **100 Pytests** | [Live Arcade](https://pixora17.vercel.app/) • [Code](https://github.com/Spidey173/Pixora) |
+| **⚡ Darkrai** | DevSecOps & AST Linter | Event-driven webhook platform with sub-5ms HMAC-SHA256 gateway, Redis worker queue with DLQ, Python AST security linter (`ast.parse()`), pgvector RAG notes (HNSW), and transactional outbox. | **65 Pytests** | [Live Console](https://darkrai17.vercel.app/) • [Code](https://github.com/Spidey173/Darkrai) |
+| **📑 Veridocs** | Document Q&A & Verification | PDF upload with real page citations — click any citation to jump to the exact source page. FastAPI backend, **FastEmbed ONNX** semantic search, **SQLite** storage, Next.js 16 frontend. | **90 Pytests** | [Live Demo](https://veridocs17.vercel.app/) • [Code](https://github.com/Spidey173/Veridocs) |
+| **🔍 Prism** | PDF Proofing & Audit | Automated PDF document auditor that detects **conflicting metrics, table math errors, reversed dates, and semantic contradictions**, pinning clickable evidence to source pages. FastAPI + PostgreSQL + Next.js 15. | **91 Pytests** | [Code](https://github.com/Spidey173/Prism) |
 
 ---
 
@@ -102,10 +101,11 @@
   </a>
 </p>
 
-* **Backend &amp; APIs**: Python (3.11/3.12), FastAPI, Flask 3, RESTful APIs, Redis (Caching, Queues &amp; Lua), Pydantic v2, WebSockets
+* **Backend & APIs**: Python (3.11/3.12), FastAPI, Flask 3, RESTful APIs, Redis (Caching, Queues & Lua), Pydantic v2, WebSockets
 * **Data Engineering**: PostgreSQL 16 (Neon), Bulk psycopg COPY Streaming (~42k rows/sec), Apache Airflow DAGs, AWS S3 Lakehouse, AWS Glue ETL, Dead Letter Queues (DLQ)
-* **Retrieval &amp; Search**: pgvector (HNSW Indexing), FastEmbed ONNX BGE Embeddings, BM25 Lexical Search, Reciprocal Rank Fusion (RRF), Temporal Filtering (`as_of`)
-* **DevOps &amp; Testing**: Docker, Docker Compose, Pytest (470+ tests across repositories), Playwright E2E browser testing, GitHub Actions CI/CD
+* **Retrieval & Search**: pgvector (HNSW Indexing), FastEmbed ONNX BGE Embeddings, BM25 Lexical Search, Reciprocal Rank Fusion (RRF), Temporal Filtering (`as_of`)
+* **Document AI**: PDF parsing & proofing, deterministic fact-checking (sum, date, metric conflict detection), LLM-backed semantic contradiction detection
+* **DevOps & Testing**: Docker, Docker Compose, Pytest (520+ tests across repositories), GitHub Actions CI/CD
 
 ---
 
@@ -121,7 +121,7 @@
   * Wrote automated Python validation scripts to inspect data formatting and catch schema errors before downstream ingestion.
   * Collaborated with team members to monitor and document production pipelines across daily operations.
 
-* **Python Backend &amp; Full-Stack Intern · PyGenicArc** *(Feb 2025 – May 2025 · Chitradurga)*
+* **Python Backend & Full-Stack Intern · PyGenicArc** *(Feb 2025 – May 2025 · Chitradurga)*
   * Co-led an intern team developing DailyDrop (e-commerce platform), modularizing core logic into catalog, order, and payment services.
   * Designed normalized PostgreSQL schemas with connection pooling and configured CI pipelines executing automated Pytests.
 
