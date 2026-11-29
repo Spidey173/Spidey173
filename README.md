@@ -47,7 +47,7 @@
     </td>
     <td align="center" width="20%">
       <b>520+</b><br/>
-      <sub>Automated Pytests across 6 repositories</sub>
+      <sub>Automated Pytests</sub>
     </td>
   </tr>
 </table>
@@ -130,7 +130,7 @@
 ## 🎓 Education
 
 * **Master of Computer Applications (MCA)** — Jain University, Bengaluru *(2025–2027)* | **CGPA: 8.45 / 10**
-* **Bachelor of Computer Applications (BCA)** — Davangere University, Chitradurga *(2022–2025)* | **CGPA: 8.07 / 10** (First Class with Distinction)
+* **Bachelor of Computer Applications (BCA)** — Davangere University, Chitradurga *(2022–2025)* | **CGPA: 8.07 / 10**
 
 ---
 
