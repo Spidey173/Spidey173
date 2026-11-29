@@ -25,35 +25,6 @@
 
 ---
 
-## ⚡ Key Highlights & Metrics
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="20%">
-      <b>5.86M</b><br/>
-      <sub>Financial records processed by LedgerFlow</sub>
-    </td>
-    <td align="center" width="20%">
-      <b>~42,000 /s</b><br/>
-      <sub>Bulk PostgreSQL binary <code>COPY</code> throughput</sub>
-    </td>
-    <td align="center" width="20%">
-      <b>&lt; 1 ms</b><br/>
-      <sub>Redis Lua atomic stock locking in DailyDrop</sub>
-    </td>
-    <td align="center" width="20%">
-      <b>0.0%</b><br/>
-      <sub>Future data leakage in Chronexa temporal search</sub>
-    </td>
-    <td align="center" width="20%">
-      <b>520+</b><br/>
-      <sub>Automated Pytests</sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🚀 Featured Projects
 
 ### 🛒 [DailyDrop — Quick-Commerce Web Platform](https://github.com/Spidey173/Dailydrop)
