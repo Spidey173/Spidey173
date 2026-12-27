@@ -3,12 +3,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:1e1b4b,70:311042,100:090d16&height=200&section=header&text=Pruthvi%20R&fontSize=44&fontColor=ff4d4d&fontAlignY=42&animation=fadeIn" width="100%" alt="Pruthvi R" />
 
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=42&lines=%E2%9A%A1+Async+FastAPI%2C+PostgreSQL+Atomic+Locks+%26+Idempotency;%F0%9F%A7%A0+pgvector+Hybrid+RAG+%26+Citation+Verification;%F0%9F%9B%A1%EF%B8%8F+DevSecOps+AST+Linting+%26+Durable+Webhooks;%F0%9F%8F%A6+5.86M+Row+Warehouses+%26+Shadow-Schema+Bulk+COPY;%E2%8F%B3+SCD+Type+2+Temporal+Modeling+%26+PDF+Auditing" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=42&lines=%E2%9A%A1+Async+FastAPI%2C+PostgreSQL+Atomic+Locks+%26+Idempotency;%F0%9F%93%8A+DuckDB+%26+ZSTD+Parquet+Multi-Tenant+Analytics;%F0%9F%9B%A1%EF%B8%8F+GitHub+PR+Security+Scanning%2C+Bandit+AST+%26+Ollama;%F0%9F%A7%A0+pgvector+Hybrid+RAG+%26+Citation+Verification;%F0%9F%8F%A6+Shadow-Schema+Bulk+COPY+%26+SCD+Type+2+Warehouses" alt="Typing SVG" />
   </a>
 
   <p align="center">
-    <a href="https://pruthvi-17.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-pruthvi--17.vercel.app-ff4d4d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://pruthvi-17.vercel.app/Pruthvi_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF%20Download-22c55e?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+    <a href="https://pruthvir.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-pruthvir.vercel.app-ff4d4d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://pruthvir.vercel.app/Pruthvi_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF%20Download-22c55e?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
     <a href="https://www.linkedin.com/in/pruthvir173/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:pruthvi.r0006@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
@@ -36,6 +36,24 @@
 
 ---
 
+### 📊 [Kyubi — Multi-Tenant CSV Analytics & Dashboard Platform](https://github.com/Spidey173/Kyubi)
+*Multi-tenant, role-governed CSV analytics and workflow platform built with FastAPI, PostgreSQL 16, SQLAlchemy 2.x, Alembic (13 migrations), DuckDB, ZSTD Parquet, and React 18.*
+* **Problem**: Ad-hoc spreadsheet analysis breaks multi-tenant isolation, mutates raw uploads destructively, and loses dashboard state under concurrent team edits.
+* **Engineering**: 4-stage streaming CSV-to-ZSTD Parquet ingestion with automated type inference, DuckDB profiling and 18 data-quality rules, non-destructive cleaning runs, parameterized DuckDB filter ASTs, composite-FK workspace/project RBAC, CAS-locked (`409`) 12-widget Chart.js dashboards with immutable revisions, formula-safe CSV/XLSX/PDF exports, and capability sharing links.
+* **Testing & Proof**: **175 backend Pytests** + **73 frontend Vitest tests** across 16 suites, Ruff (`S101`), ESLint (`--max-warnings 0`), and PostgreSQL 16 Alembic migration CI.
+* 🌐 **Links**: [Live Demo](https://kyubi17.vercel.app/) · [GitHub Repo](https://github.com/Spidey173/Kyubi)
+
+---
+
+### 🛡️ [Nichirin AI — GitHub PR Security Scanner & Local AI Review](https://github.com/Spidey173/Nichirin)
+*Automated GitHub Pull Request security scanner and local Ollama AI code review platform built with FastAPI, PostgreSQL 16, Alembic, Bandit AST, React 18, and TypeScript.*
+* **Problem**: Manual PR security reviews miss subtle Python anti-patterns and leak proprietary code when teams depend solely on external cloud LLMs.
+* **Engineering**: Direct PR URL scanning and `HMAC-SHA256` signed GitHub webhooks staging changed `.py` files in traversal-safe temp directories (`shell=False`) for isolated Bandit AST + custom `NR001–NR005` checks, bounded `P0–P4` risk scoring, local Ollama (`qwen2.5-coder:7b`) reviews with deterministic static fallback, interactive PR follow-up chat, and a 5-page React 18 + TypeScript workbench.
+* **Testing & Proof**: **32 backend Pytests** + **14 frontend Vitest tests**, Ruff, `py_compile`, TypeScript typecheck, and PostgreSQL 16 migration CI.
+* 🌐 **Links**: [Live Demo](https://nichirin17.vercel.app/) · [GitHub Repo](https://github.com/Spidey173/Nichirin)
+
+---
+
 ### 📝 [Ryuu — Citation-Verified Hybrid RAG Workspace](https://github.com/Spidey173/Ryuu)
 *Citation-verified AI Markdown workspace built with FastAPI, SQLAlchemy 2.0, PostgreSQL 16 (`pgvector` HNSW + `tsvector` GIN), Redis 7, FastEmbed, React 18, TypeScript, and CodeMirror 6.*
 * **Problem**: Dense-only vector search misses exact technical identifiers, hallucinates on out-of-scope questions, and corrupts search indexes during rapid concurrent note edits.
@@ -45,22 +63,13 @@
 
 ---
 
-### ⚡ [Darkrai — DevSecOps Webhook Processor & AST Linter](https://github.com/Spidey173/Darkrai)
-*Durable GitHub webhook processor, Python AST security linter, and real-time Next.js 15 observability console built with FastAPI, PostgreSQL 16, Redis 7, SQLAlchemy, and Alembic.*
-* **Problem**: Synchronous webhook handlers drop events under traffic spikes, execute duplicate PR/Slack actions, and suffer high false-positive rates in regex-based scanners.
-* **Engineering**: Raw-byte `X-Hub-Signature-256` verification, delivery-ID deduplication, PostgreSQL-persisted Redis queue with worker lease heartbeats, backpressure shedding, tenant-scoped DLQ replay, Redis Pub/Sub live event streaming, and a Python **AST security linter** mapped to PR diff lines (evaluated against Bandit).
-* **Testing & Proof**: **111 collected backend Pytests** (SQLite + live PostgreSQL 16 / Redis 7 CI) + **30 frontend Vitest tests** across 7 suites, Ruff, TypeScript, and ESLint in CI.
-* 🌐 **Links**: [Live Interactive Sandbox](https://darkrai-demo.vercel.app/) · [Observability Console](https://darkrai-demo.vercel.app/dashboard?demo=1) · [GitHub Repo](https://github.com/Spidey173/Darkrai)
-
----
-
 ## 🛠️ More Projects
 
 | Project | Focus | Key Highlights | Verified Testing | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **🏦 LedgerFlow** | Banking ETL & PostgreSQL 16 Warehouse | Topological 10-table validation (`Decimal` math, cross-chunk PK dedup, DLQ quarantine), shadow-schema bulk `COPY` (`ALTER SCHEMA RENAME` atomic `0.25s` swap), `pipeline_runs` lineage, and RBAC FastAPI analytics API. | **686k rows/s** `COPY` (5.86M rows in `17.20s`), **100% fault recall**, **219 Pytests** | [Live](https://ledgerflow-etl.vercel.app/) · [Code](https://github.com/Spidey173/LedgerFlow) |
-| **⏳ Chronos** | Temporal Warehouse & SCD Type 2 Engine | Set-based PostgreSQL 16 SCD Type 2 merge (`MIN(effective_date)`), `TIMESTAMPTZ` + `EXCLUDE USING gist` overlap protection, `pg_advisory_xact_lock` batch claiming, streaming `COPY`, `psycopg_pool`, and Alembic migrations. | **235k rows/s** streaming `COPY` (2.89× faster), **73 tests · 91.66% cov** | [Live](https://chronos17.vercel.app/) · [Code](https://github.com/Spidey173/Chronos) |
-| **🔍 Prism** | PDF Proofing & Semantic Audit | 4 deterministic rules (`same_metric_conflict`, `sum_mismatch`, `percent_mismatch`, `date_order`), `FastEmbed` + `pgvector` + NumPy cosine ranking, verdict cache, JWT multi-tenancy, async `AuditJob` worker, and optional OCR. | **1.000 Precision / 0.867 F1** live eval, **175 Pytests + 9 Web tests** | [Live](https://prism17.vercel.app/) · [Code](https://github.com/Spidey173/Prism) |
+| **⚡ Darkrai** | DevSecOps Webhook Processor & AST Linter | Raw-byte `X-Hub-Signature-256` verification, delivery-ID deduplication, PostgreSQL-persisted Redis queue with worker lease heartbeats, DLQ replay, and Python AST linter. | **111 Pytests + 30 Vitest tests** | [Live](https://darkrai-demo.vercel.app/) · [Code](https://github.com/Spidey173/Darkrai) |
+| **🏦 LedgerFlow** | Banking ETL & PostgreSQL 16 Warehouse | Topological 10-table validation (`Decimal` math, cross-chunk PK dedup, DLQ quarantine), shadow-schema bulk `COPY` (`ALTER SCHEMA RENAME` atomic `0.25s` swap), and RBAC FastAPI API. | **686k rows/s** `COPY` (5.86M rows), **219 Pytests** | [Live](https://ledgerflow-etl.vercel.app/) · [Code](https://github.com/Spidey173/LedgerFlow) |
+| **⏳ Chronos** | Temporal Warehouse & SCD Type 2 Engine | Set-based PostgreSQL 16 SCD Type 2 merge (`MIN(effective_date)`), `TIMESTAMPTZ` + `EXCLUDE USING gist` overlap protection, `pg_advisory_xact_lock`, and streaming `COPY`. | **235k rows/s** streaming `COPY`, **73 tests · 91.66% cov** | [Live](https://chronos17.vercel.app/) · [Code](https://github.com/Spidey173/Chronos) |
 
 ---
 
@@ -73,9 +82,9 @@
 </p>
 
 * **Backend & APIs**: Python (3.10–3.12), FastAPI (Sync & Async), SQLAlchemy 2.0, Alembic, Pydantic v2, `psycopg 3` / `psycopg_pool`, Redis 7 (Lua locks, rate limiting, Pub/Sub, Streams), JWT / Argon2id
-* **Data Engineering**: PostgreSQL 16/17 (Shadow-Schema Bulk `COPY` ~686k rows/s, Set-Based SCD Type 2, `btree_gist` Exclusion Constraints, `pg_advisory_xact_lock`, `FOR UPDATE SKIP LOCKED` Outbox), `Decimal` Financial Math, Pandas
-* **Retrieval & Document AI**: `pgvector` (HNSW), Native `tsvector` GIN FTS + RRF, FastEmbed ONNX (`bge-small-en-v1.5`), PyMuPDF, `pysbd`, Tesseract OCR, Python AST Analysis, Claim & Citation Verification
-* **Frontend & Quality**: Next.js 15, React 18/19, TypeScript, CodeMirror 6, TanStack Query, Chart.js, Docker Compose, Pytest (**700+ automated tests across repositories**), Testcontainers, Vitest, Playwright, Ruff, Black, Mypy, GitHub Actions CI/CD
+* **Data Engineering**: DuckDB, ZSTD Parquet, PostgreSQL 16/17 (Shadow-Schema Bulk `COPY` ~686k rows/s, Set-Based SCD Type 2, `btree_gist` Exclusion Constraints, `pg_advisory_xact_lock`, `FOR UPDATE SKIP LOCKED` Outbox), `Decimal` Financial Math, Pandas
+* **Security & AI Systems**: Bandit AST + custom Python AST rules, Local Ollama LLM integration + static fallback, `pgvector` (HNSW), Native `tsvector` GIN FTS + RRF, FastEmbed ONNX (`bge-small-en-v1.5`), Claim & Citation Verification
+* **Frontend & Quality**: React 18/19, Next.js 15, TypeScript, CodeMirror 6, TanStack Query, Chart.js, Docker Compose, Pytest, Testcontainers, Vitest, Playwright, Ruff, Black, Mypy, GitHub Actions CI/CD
 
 ---
 
